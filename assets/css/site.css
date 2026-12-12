@@ -268,9 +268,16 @@ html{scroll-behavior:smooth}
 
 /* Published: plugins and mods with download counts */
 .pub-stats{margin:0 0 48px}
-.pub-k{margin:0 0 14px}
-.pub-l{margin-bottom:48px;border-top:1px solid var(--line)}
-.pub-l:last-child{margin-bottom:0}
+.pub-g{border-top:1px solid var(--line)}
+.pub-g:last-child{border-bottom:1px solid var(--line)}
+.pub-g summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto 24px;align-items:center;gap:28px;padding:22px 0}
+.pub-g summary::-webkit-details-marker{display:none}
+.pub-g summary:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+.pub-g summary .pub-k{font-size:14px;color:var(--ink)}
+.pub-g summary:hover .pub-k,.pub-g[open] .pub-k{color:var(--accent)}
+.pub-g[open] .op-x{background:linear-gradient(var(--accent),var(--accent)) center/16px 2px no-repeat}
+.pub-l{border-top:1px solid var(--line)}
+.pub-l li:last-child{border-bottom:0}
 .pub-l li{display:grid;grid-template-columns:220px 1fr 130px 240px;grid-template-rows:auto auto;column-gap:28px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
 .pub-l h3{grid-row:span 2;font:700 26px/1.05 var(--cond);text-transform:uppercase}
 .pub-l p{color:var(--mute);font-size:16px}
@@ -282,6 +289,8 @@ html{scroll-behavior:smooth}
 .pub-l .more:hover{color:var(--accent)}
 .pub-l li:hover h3{color:var(--accent)}
 @container (max-width:760px){
+  .pub-g summary{gap:14px}
+  .pub-g .op-x{grid-column:3}
   .pub-l li{grid-template-columns:1fr auto;row-gap:6px}
   .pub-l h3{grid-row:auto;font-size:24px}
   .pub-l p,.pub-l li>.hud{grid-column:1/-1}
