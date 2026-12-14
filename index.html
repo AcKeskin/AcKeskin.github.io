@@ -138,7 +138,12 @@
 	</article>
 	<article class="feat" data-poi="Asset · Black Den" data-k="b">
 		<div class="media"><img src="images/black_den.jpg" alt="Black Den desktop app with voice panel, channels and chat" loading="lazy" style="object-position:top" /><div class="br"></div><span class="hud h2">16:9 · Private</span></div>
-		<div class="info"><p class="hud k">02 / Apps</p><h3>Black<br>Den</h3><p>A self-hosted chat and voice app I built for game nights with friends. Text, voice, screen share and a music bot, with desktop, web and Android clients.</p><span class="hud">Qt 6 / QML · Go · LiveKit · AWS</span><span class="hud pvt">Private repo</span></div>
+		<div class="info"><p class="hud k">02 / Apps</p><h3>Black<br>Den</h3><p>A self-hosted chat and voice app I built for game nights with friends. Text, voice, screen share and a music bot, with desktop, web and Android clients.</p><ul class="facts">
+			<li>Go server with LiveKit for voice and screen share, on AWS. Encrypted off-site backups with restore checks and uptime alerts.</li>
+			<li>Qt 6 / QML desktop app, a web client that looks the same, and an Android app around the web client.</li>
+			<li>Owner admin page: invites with limits, join approval, crash reports, backup and release status.</li>
+			<li>Signed one-click releases with in-app update notices. CI builds Windows on my own PC, with a GitHub runner as fallback.</li>
+		</ul><span class="hud">Qt 6 / QML · Go · LiveKit · AWS</span><span class="hud pvt">Private repo</span></div>
 	</article>
 	<div class="grid">
 		<article class="card"><div class="media"><img src="images/canvas_deck.jpg" alt="Canvas Deck editor with slide list, canvas and notes" loading="lazy" /><div class="br dim"></div><span class="hud h1">03</span><span class="hud h2">16:10</span></div><div class="info"><h3>Canvas Deck</h3><p>Obsidian slide decks where every slide is an infinite Excalidraw canvas. Saved views, pen, laser pointer, PDF and HTML export.</p><span class="hud">TypeScript · Obsidian</span><a class="more" href="https://github.com/AcKeskin/canvas-deck" target="_blank" rel="noopener">Source →</a></div></article>
@@ -199,7 +204,11 @@ Loaded <b>7</b> rules. Auditing 3 files...
 		<details class="pub-g">
 			<summary data-poi="Asset · Games in progress" data-k="b"><span class="hud pub-k"><span class="a">C</span> · Games in progress</span><span class="hud">1 game</span><i class="op-x" aria-hidden="true"></i></summary>
 			<ul class="pub-l">
-			<li data-poi="Asset · House of Coin" data-k="b"><h3>House of Coin</h3><p>Idle game about a medieval merchant family. Craft, trade on a market with moving prices, hire workers and outgrow AI rival houses. Time keeps running while the game is closed.</p><span class="hud">C# · Godot 4 · xUnit</span></li>
+			<li data-poi="Asset · House of Coin" data-k="b"><h3>House of Coin</h3><p>Idle game about a medieval merchant family. Craft, trade on a market with moving prices, hire workers and outgrow AI rival houses. Time keeps running while the game is closed.</p><span class="hud">C# · Godot 4 · xUnit</span><span class="links2"><a class="more" href="https://github.com/AcKeskin/AcKeskin.github.io/releases/tag/house-of-coin" target="_blank" rel="noopener">Windows download →</a></span><ul class="facts">
+				<li>Simulation core in plain C# with no engine code, covered by xUnit tests.</li>
+				<li>Prices follow supply and demand. AI houses pick what to build by profit, and use bribes to win elections.</li>
+				<li>Godot 4 .NET client for Windows, Linux and Android. A capture mode writes seeded screenshots of each UI state.</li>
+			</ul></li>
 		</ul>
 		</details>
 	</div>
